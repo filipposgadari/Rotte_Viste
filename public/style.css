@@ -1,0 +1,49 @@
+/* header homepage */
+.header{
+    /* background-image: url('/media/homepage.jpeg'); */
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: red;
+}
+
+/* Contatti */
+
+.box{
+    border: dotted white 2px;
+    min-height: 250px;
+    max-width: 250px;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+
+.box:hover{
+    border: 3px solid white;
+    transform: translateY(-10px);
+}
+
+.icon{
+    font-size: 50px;
+}
+
+/* Sezione dipendenti azienda */
+.userHeight{
+    height: 70vh;
+}
+
+/* Sezione film */
+
+.movies{
+    background-image: url('/media/homepage.jpeg');
+    min-height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.cardImg{
+    height: 250px;
+    object-position: center;
+}
